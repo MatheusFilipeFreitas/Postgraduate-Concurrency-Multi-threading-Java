@@ -23,7 +23,7 @@ class ForkJoinSum {
         }
     }
 
-    public class SumTask extends RecursiveTask<Long> {
+     class SumTask extends RecursiveTask<Long> {
         private static final int THRESHOLD = 10_000;
         private final long[] array;
         private final int start;
